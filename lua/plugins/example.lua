@@ -9,6 +9,7 @@ if true then return {} end
 -- * disable/enabled LazyVim plugins
 -- * override the configuration of LazyVim plugins
 return {
+  { "github/copilot.vim" },
   -- add gruvbox
   { "ellisonleao/gruvbox.nvim" },
 
